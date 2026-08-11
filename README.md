@@ -1,6 +1,6 @@
 # Sentinel-X
 
-Sentinel-X is a multi-agent autonomous ecosystem for detecting, analyzing, and responding to environmental crises, with a focus on illegal deforestation. Instead of operating as a passive dashboard, the platform uses an agentic workflow in n8n to coordinate specialized AI roles that gather evidence, verify context, and generate structured policy responses aligned with climate and land-protection goals.
+Sentinel-X is a multi-agent autonomous ecosystem for detecting, analyzing, and responding to environmental crises, with a focus on illegal deforestation. Instead of operating as a passive dashboard, the platform uses an agentic workflow in n8n to coordinate specialized AI roles that gather evidence, verify context, and generate structured policy responses aligned with climate and land-protection goals. 
 
 This repository contains the browser-based command interface, a lightweight Node.js proxy for local webhook communication, and the exported n8n workflow that powers the agent orchestration layer.
 
